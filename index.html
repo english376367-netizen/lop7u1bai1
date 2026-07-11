@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Tập Thì Hiện Tại Đơn</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f7f6;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        .exercise-card {
+            background: #fff;
+            padding: 25px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .exercise-title {
+            font-size: 1.3rem;
+            color: #2980b9;
+            border-bottom: 2px solid #2980b9;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        .question {
+            margin-bottom: 15px;
+            padding: 10px;
+            border-radius: 4px;
+        }
+        select, input[type="text"] {
+            padding: 6px 10px;
+            font-size: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin: 0 5px;
+            background-color: #fff;
+        }
+        input[type="text"] {
+            width: 120px;
+            text-align: center;
+        }
+        .options-group {
+            margin-top: 5px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .radio-label {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+        .radio-label input {
+            margin-right: 10px;
+        }
+        button {
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.3s;
+            margin-top: 15px;
+        }
+        button:hover {
+            background-color: #219653;
+        }
+        .result-box {
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        .explanation {
+            margin-top: 5px;
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            display: none;
+            background: #fdf2e9;
+            padding: 8px;
+            border-left: 4px solid #e67e22;
+            border-radius: 4px;
+        }
+        .correct-ans {
+            background-color: #d4edda !important;
+            border-left: 4px solid #28a745;
+        }
+        .wrong-ans {
+            background-color: #f8d7da !important;
+            border-left: 4px solid #dc3545;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>BÀI TẬP TIẾNG ANH - THÌ HIỆN TẠI ĐƠN</h1>
+
+    <!-- BÀI 3 -->
+    <div class="exercise-card" id="ex3">
+        <h2 class="exercise-title">Bài 3: Khoanh tròn vào câu trả lời đúng</h2>
+        <form id="form-ex3">
+            <!-- Q1 -->
+            <div class="question" id="ex3-q1">
+                1. My sister 
+                <select data-ans="goes">
+                    <option value="">--Chọn--</option>
+                    <option value="go">go</option>
+                    <option value="goes">goes</option>
+                </select> ice skating every winter.
+                <div class="explanation">Giải thích: "My sister" là ngôi thứ 3 số ít, động từ "go" thêm "es" thành "goes".</div>
+            </div>
+            <!-- Q2 -->
+            <div class="question" id="ex3-q2">
+                2. They seldom 
+                <select data-ans="have">
+                    <option value="">--Chọn--</option>
+                    <option value="have">have</option>
+                    <option value="has">has</option>
+                </select> dinner with each other.
+                <div class="explanation">Giải thích: Chủ ngữ "They" đi với động từ nguyên mẫu "have".</div>
+            </div>
+            <!-- Q3 -->
+            <div class="question" id="ex3-q3">
+                3. I 
+                <select data-ans="come">
+                    <option value="">--Chọn--</option>
+                    <option value="come">come</option>
+                    <option value="comes">comes</option>
+                </select> from Ha Noi, Viet Nam.
+                <div class="explanation">Giải thích: Chủ ngữ "I" đi với động từ nguyên mẫu "come".</div>
+            </div>
+            <!-- Q4 -->
+            <div class="question" id="ex3-q4">
+                4. Jim and I 
+                <select data-ans="don't">
+                    <option value="">--Chọn--</option>
+                    <option value="don't">don't</option>
+                    <option value="doesn't">doesn't</option>
+                </select> go to school by bus.
+                <div class="explanation">Giải thích: "Jim and I" tương đương với chủ ngữ số nhiều "We", dùng trợ động từ phủ định "don't".</div>
+            </div>
+            <!-- Q5 -->
+            <div class="question" id="ex3-q5">
+                5. His hobby 
+                <select data-ans="is">
+                    <option value="">--Chọn--</option>
+                    <option value="is">is</option>
+                    <option value="are">are</option>
+                </select> collecting stamps.
+                <div class="explanation">Giải thích: "His hobby" (Sở thích của anh ấy) là danh từ số ít, đi với To-be "is".</div>
+            </div>
+            <!-- Q6 -->
+            <div class="question" id="ex3-q6">
+                6. Jane and I 
+                <select data-ans="are">
+                    <option value="">--Chọn--</option>
+                    <option value="am">am</option>
+                    <option value="are">are</option>
+                </select> best friends.
+                <div class="explanation">Giải thích: "Jane and I" là 2 người (số nhiều), tương đương "We" nên dùng To-be "are".</div>
+            </div>
+            <!-- Q7 -->
+            <div class="question" id="ex3-q7">
+                7. My cat doesn't 
+                <select data-ans="eat">
+                    <option value="">--Chọn--</option>
+                    <option value="eat">eat</option>
+                    <option value="eats">eats</option>
+                </select> vegetables.
+                <div class="explanation">Giải thích: Sau trợ động từ phủ định "doesn't", động từ trở về dạng nguyên mẫu "eat".</div>
+            </div>
+            <!-- Q8 -->
+            <div class="question" id="ex3-q8">
+                8. 
+                <select data-ans="Does">
+                    <option value="">--Chọn--</option>
+                    <option value="Does">Does</option>
+                    <option value="Do">Do</option>
+                </select> your mother finish her work at 4 o'clock?
+                <div class="explanation">Giải thích: "your mother" là ngôi thứ 3 số ít, dùng trợ động từ câu hỏi là "Does".</div>
+            </div>
+            <!-- Q9 -->
+            <div class="question" id="ex3-q9">
+                9. We 
+                <select data-ans="watch">
+                    <option value="">--Chọn--</option>
+                    <option value="watch">watch</option>
+                    <option value="watches">watches</option>
+                </select> Tv everyday.
+                <div class="explanation">Giải thích: Chủ ngữ số nhiều "We" đi với động từ nguyên mẫu "watch".</div>
+            </div>
+            <!-- Q10 -->
+            <div class="question" id="ex3-q10">
+                10. Peter never 
+                <select data-ans="forgets">
+                    <option value="">--Chọn--</option>
+                    <option value="forget">forget</option>
+                    <option value="forgets">forgets</option>
+                </select> to do his homework.
+                <div class="explanation">Giải thích: "Peter" là danh từ số ít, động từ "forget" phải thêm "s" thành "forgets".</div>
+            </div>
+            <!-- Q11 -->
+            <div class="question" id="ex3-q11">
+                11. Tom always 
+                <select data-ans="wins">
+                    <option value="">--Chọn--</option>
+                    <option value="win">win</option>
+                    <option value="wins">wins</option>
+                </select> when he plays chess.
+                <div class="explanation">Giải thích: "Tom" là danh từ số ít, động từ "win" thêm "s" thành "wins".</div>
+            </div>
+            <!-- Q12 -->
+            <div class="question" id="ex3-q12">
+                12. 
+                <select data-ans="Are">
+                    <option value="">--Chọn--</option>
+                    <option value="Do">Do</option>
+                    <option value="Are">Are</option>
+                </select> you a student?
+                <div class="explanation">Giải thích: Phía sau có cụm danh từ "a student", câu hỏi kiểm tra danh tính dùng động từ To-be "Are".</div>
+            </div>
+            <!-- Q13 -->
+            <div class="question" id="ex3-q13">
+                13. Mice 
+                <select data-ans="are">
+                    <option value="">--Chọn--</option>
+                    <option value="is">is</option>
+                    <option value="are">are</option>
+                </select> afraid of cats.
+                <div class="explanation">Giải thích: "Mice" là dạng số nhiều của "Mouse" (những con chuột), do đó phải dùng "are".</div>
+            </div>
+            <!-- Q14 -->
+            <div class="question" id="ex3-q14">
+                14. How does your father 
+                <select data-ans="travel">
+                    <option value="">--Chọn--</option>
+                    <option value="travel">travel</option>
+                    <option value="travels">travels</option>
+                </select> to work everyday?
+                <div class="explanation">Giải thích: Trong câu hỏi đã mượn trợ động từ "does", động từ chính chuyển về nguyên mẫu "travel".</div>
+            </div>
+            <!-- Q15 -->
+            <div class="question" id="ex3-q15">
+                15. They sometimes 
+                <select data-ans="go">
+                    <option value="">--Chọn--</option>
+                    <option value="go">go</option>
+                    <option value="goes">goes</option>
+                </select> sightseeing in rural areas.
+                <div class="explanation">Giải thích: Chủ ngữ số nhiều "They" đi với động từ nguyên mẫu "go".</div>
+            </div>
+
+            <button type="button" onclick="checkExercise3()">Chấm điểm Bài 3</button>
+            <div class="result-box" id="result-ex3"></div>
+        </form>
+    </div>
+
+    <!-- BÀI 4 -->
+    <div class="exercise-card" id="ex4">
+        <h2 class="exercise-title">Bài 4: Cho dạng đúng của động từ trong ngoặc ở thì hiện tại đơn</h2>
+        <form id="form-ex4">
+            <p style="font-size:0.9rem; color:#e67e22;">* Lưu ý: Viết thường, nếu có 2 ô trống thì điền từ tương ứng.</p>
+            
+            <div class="question" id="ex4-q1">
+                1. Nurses and doctors (work) <input type="text" data-ans="work"> in hospitals.
+                <div class="explanation">Giải thích: "Nurses and doctors" là chủ ngữ số nhiều, giữ nguyên động từ "work".</div>
+            </div>
+            <div class="question" id="ex4-q2">
+                2. This schoolbag (belong) <input type="text" data-ans="belongs"> to Jim.
+                <div class="explanation">Giải thích: "This schoolbag" là danh từ số ít, động từ "belong" thêm "s".</div>
+            </div>
+            <div class="question" id="ex4-q3">
+                3. <input type="text" data-ans="does" style="width:70px;"> the performance (begin) <input type="text" data-ans="begin" style="width:70px;"> at 7pm?
+                <div class="explanation">Giải thích: Câu nghi vấn với chủ ngữ số ít "the performance" mượn trợ động từ "Does", động từ "begin" giữ nguyên dạng.</div>
+            </div>
+            <div class="question" id="ex4-q4">
+                4. Sometimes, I (get) <input type="text" data-ans="get" style="width:70px;"> up before the sun (rise) <input type="text" data-ans="rises" style="width:70px;">.
+                <div class="explanation">Giải thích: Chủ ngữ "I" đi với động từ nguyên mẫu "get"; "the sun" là số ít đi với động từ thêm s "rises".</div>
+            </div>
+            <div class="question" id="ex4-q5">
+                5. Whenever she (be) <input type="text" data-ans="is" style="width:70px;"> in trouble, she (call) <input type="text" data-ans="calls" style="width:70px;"> me for help.
+                <div class="explanation">Giải thích: "she" số ít nên To-be là "is", động từ "call" thêm "s" thành "calls".</div>
+            </div>
+            <div class="question" id="ex4-q6">
+                6. Dogs (have) <input type="text" data-ans="have"> better eyesight than humans.
+                <div class="explanation">Giải thích: Chủ ngữ số nhiều "Dogs" đi với động từ nguyên mẫu "have".</div>
+            </div>
+            <div class="question" id="ex4-q7">
+                7. She (speak) <input type="text" data-ans="speaks"> four different languages.
+                <div class="explanation">Giải thích: Chủ ngữ số ít "She" động từ thêm "s" thành "speaks".</div>
+            </div>
+            <div class="question" id="ex4-q8">
+                8. The Garage Sale (open) <input type="text" data-ans="opens" style="width:70px;"> on 2nd of August and (finish) <input type="text" data-ans="finishes" style="width:70px;"> on 4th of October.
+                <div class="explanation">Giải thích: "The Garage Sale" là số ít, động từ "open" thêm "s", "finish" tận cùng là "sh" nên thêm "es".</div>
+            </div>
+            <div class="question" id="ex4-q9">
+                9. She (be) <input type="text" data-ans="is"> a great teacher.
+                <div class="explanation">Giải thích: Chủ ngữ số ít "She" đi với To-be "is".</div>
+            </div>
+            <div class="question" id="ex4-q10">
+                10. Who <input type="text" data-ans="does" style="width:70px;"> this umbrella (belong) <input type="text" data-ans="belong" style="width:70px;"> to?
+                <div class="explanation">Giải thích: Câu hỏi với chủ ngữ số ít "this umbrella" mượn trợ động từ "does", động từ "belong" giữ nguyên dạng.</div>
+            </div>
+            <div class="question" id="ex4-q11">
+                11. Who (go) <input type="text" data-ans="goes"> to the theater once a month?
+                <div class="explanation">Giải thích: Từ hỏi "Who" khi làm chủ ngữ hỏi cho một người/nhóm chưa biết thường được chia số ít, "go" thêm "es" thành "goes".</div>
+            </div>
+            <div class="question" id="ex4-q12">
+                12. James often (skip) <input type="text" data-ans="skips"> breakfast.
+                <div class="explanation">Giải thích: Chủ ngữ số ít "James" động từ "skip" thêm "s".</div>
+            </div>
+            <div class="question" id="ex4-q13">
+                13. I rarely (do) <input type="text" data-ans="do"> morning exercises.
+                <div class="explanation">Giải thích: Chủ ngữ "I" đi với động từ nguyên mẫu "do".</div>
+            </div>
+            <div class="question" id="ex4-q14">
+                14. My cousin (have) <input type="text" data-ans="has"> a driving lesson once a week.
+                <div class="explanation">Giải thích: "My cousin" là số ít, động từ bọc lộ ở dạng ngôi số ít của "have" là "has".</div>
+            </div>
+            <div class="question" id="ex4-q15">
+                15. My father and I often (play) <input type="text" data-ans="play"> football with each other.
+                <div class="explanation">Giải thích: "My father and I" tương đương chủ ngữ số nhiều "We" nên động từ giữ nguyên mẫu "play".</div>
+            </div>
+
+            <button type="button" onclick="checkExercise4()">Chấm điểm Bài 4</button>
+            <div class="result-box" id="result-ex4"></div>
+        </form>
+    </div>
+
+    <!-- BÀI 5 -->
+    <div class="exercise-card" id="ex5">
+        <h2 class="exercise-title">Bài 5: Hãy chọn câu trả lời đúng cho các câu sau</h2>
+        <form id="form-ex5">
+            <!-- Q1 -->
+            <div class="question" id="ex5-q1">
+                <p>1. My father _______ a teacher. He works in a hospital.</p>
+                <div class="options-group">
+                    <label class="radio-label"><input type="radio" name="ex5_q1" value="A"> A. Is</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q1" value="B"> B. isn't</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q1" value="C"> C. are</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q1" value="D"> D. aren't</label>
+                </div>
+                <div class="explanation" data-correct="A">Giải thích: Vế sau ghi "Ông ấy làm việc ở bệnh viện" suy ra vế trước là câu khẳng định: "Bố tôi LÀ một giáo viên" (Có thể đề sai ngữ cảnh thực tế nhưng theo ngữ pháp To-be số ít chọn Is).</div>
+            </div>
+            <!-- Q2 -->
+            <div class="question" id="ex5-q2">
+                <p>2. I _______ rock music but my brothers don't like it.</p>
+                <div class="options-group">
+                    <label class="radio-label"><input type="radio" name="ex5_q2" value="A"> A. Likes</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q2" value="B"> B. like</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q2" value="C"> C. don't like</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q2" value="D"> D. doesn't like</label>
+                </div>
+                <div class="explanation" data-correct="B">Giải thích: Diễn tả sự đối lập "nhưng các anh trai tôi không thích", suy ra "Tôi thích". Chủ ngữ "I" đi với nguyên mẫu "like".</div>
+            </div>
+            <!-- Q3 -->
+            <div class="question" id="ex5-q3">
+                <p>3. Workers always _______ helmet for safety reason.</p>
+                <div class="options-group">
+                    <label class="radio-label"><input type="radio" name="ex5_q3" value="A"> A. Wears</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q3" value="B"> B. wear</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q3" value="C"> C. don't wear</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q3" value="D"> D. doesn't wear</label>
+                </div>
+                <div class="explanation" data-correct="B">Giải thích: "Workers" số nhiều đi với động từ nguyên mẫu "wear" (Đội mũ bảo hiểm vì lý do an toàn).</div>
+            </div>
+            <!-- Q4 -->
+            <div class="question" id="ex5-q4">
+                <p>4. I don't like chocolate. I _______ eat it.</p>
+                <div class="options-group">
+                    <label class="radio-label"><input type="radio" name="ex5_q4" value="A"> A. Never</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q4" value="B"> B. often</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q4" value="C"> C. always</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q4" value="D"> D. usually</label>
+                </div>
+                <div class="explanation" data-correct="A">Giải thích: "Tôi không thích sô-cô-la" nên hành động ăn sẽ là "không bao giờ" -> chọn "Never".</div>
+            </div>
+            <!-- Q5 -->
+            <div class="question" id="ex5-q5">
+                <p>5. My classmates _______ lazy. They always do their homework.</p>
+                <div class="options-group">
+                    <label class="radio-label"><input type="radio" name="ex5_q5" value="A"> A. Are</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q5" value="B"> B. is</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q5" value="C"> C. aren't</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q5" value="D"> D. isn't</label>
+                </div>
+                <div class="explanation" data-correct="C">Giải thích: "Họ luôn làm bài tập về nhà" chứng tỏ họ "không lười". Chủ ngữ "My classmates" số nhiều nên chọn phủ định "aren't".</div>
+            </div>
+            <!-- Q6 -->
+            <div class="question" id="ex5-q6">
+                <p>6. My grandfather _______ fishing very often.</p>
+                <div class="options-group">
+                    <label class="radio-label"><input type="radio" name="ex5_q6" value="A"> A. Goes</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q6" value="B"> B. go</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q6" value="C"> C. don't go</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q6" value="D"> D. is</label>
+                </div>
+                <div class="explanation" data-correct="A">Giải thích: Cụm từ "go fishing" (đi câu cá). Chủ ngữ "My grandfather" số ít nên chia thành "Goes".</div>
+            </div>
+            <!-- Q7 -->
+            <div class="question" id="ex5-q7">
+                <p>7. _______ tidy your room?</p>
+                <div class="options-group">
+                    <label class="radio-label"><input type="radio" name="ex5_q7" value="A"> A. How often are you?</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q7" value="B"> B. How often do you?</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q7" value="C"> C. How often you</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q7" value="D"> D. How often does you</label>
+                </div>
+                <div class="explanation" data-correct="B">Giải thích: Cấu trúc câu hỏi tần suất: "How often + do/does + S + V?". Chủ ngữ là "you" đi với trợ động từ "do".</div>
+            </div>
+            <!-- Q8 -->
+            <div class="question" id="ex5-q8">
+                <p>8. Ms Thuy water the trees _______ a week.</p>
+                <div class="options-group">
+                    <label class="radio-label"><input type="radio" name="ex5_q8" value="A"> A. Once</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q8" value="B"> B. one</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q8" value="C"> C. two</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q8" value="D"> D. one time</label>
+                </div>
+                <div class="explanation" data-correct="A">Giải thích: Để nói tần suất "một lần một tuần" ta dùng từ "Once a week".</div>
+            </div>
+            <!-- Q9 -->
+            <div class="question" id="ex5-q9">
+                <p>9. What _______ your nationality? I am Vietnamese.</p>
+                <div class="options-group">
+                    <label class="radio-label"><input type="radio" name="ex5_q9" value="A"> A. Is</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q9" value="B"> B. are</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q9" value="C"> C. do</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q9" value="D"> D. does</label>
+                </div>
+                <div class="explanation" data-correct="A">Giải thích: Hỏi về quốc tịch dùng cấu trúc To-be "What is your nationality?".</div>
+            </div>
+            <!-- Q10 -->
+            <div class="question" id="ex5-q10">
+                <p>10. I really love making models and my brother _______ it too.</p>
+                <div class="options-group">
+                    <label class="radio-label"><input type="radio" name="ex5_q10" value="A"> A. Love</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q10" value="B"> B. loves</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q10" value="C"> C. don't love</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q10" value="D"> D. doesn't love</label>
+                </div>
+                <div class="explanation" data-correct="B">Giải thích: Cuối câu có từ "too" (cũng vậy), nghĩa là anh trai cũng thích. Chủ ngữ "my brother" số ít nên động từ thêm "s" -> "loves".</div>
+            </div>
+            <!-- Q11 -->
+            <div class="question" id="ex5-q11">
+                <p>11. The Smiths never _______ to their neighbors.</p>
+                <div class="options-group">
+                    <label class="radio-label"><input type="radio" name="ex5_q11" value="A"> A. Talk</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q11" value="B"> B. talks</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q11" value="C"> C. don't talk</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q11" value="D"> D. doesn't talk</label>
+                </div>
+                <div class="explanation" data-correct="A">Giải thích: "The Smiths" chỉ gia đình nhà Smith (số nhiều), động từ đi kèm ở dạng nguyên mẫu "talk". Đã có trạng từ "never" mang nghĩa phủ định nên không dùng trợ động từ phủ định nữa.</div>
+            </div>
+            <!-- Q12 -->
+            <div class="question" id="ex5-q12">
+                <p>12. My sister _______ how to swim.</p>
+                <div class="options-group">
+                    <label class="radio-label"><input type="radio" name="ex5_q12" value="A"> A. Don't know</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q12" value="B"> B. doesn't know</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q12" value="C"> C. don't knows</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q12" value="D"> D. not know</label>
+                </div>
+                <div class="explanation" data-correct="B">Giải thích: Chủ ngữ "My sister" là số ít, thể phủ định mượn trợ động từ "doesn't" + động từ nguyên mẫu "know".</div>
+            </div>
+            <!-- Q13 -->
+            <div class="question" id="ex5-q13">
+                <p>13. My teacher _______ very kind. We really like her.</p>
+                <div class="options-group">
+                    <label class="radio-label"><input type="radio" name="ex5_q13" value="A"> A. Is</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q13" value="B"> B. isn't</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q13" value="C"> C. are</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q13" value="D"> D. aren't</label>
+                </div>
+                <div class="explanation" data-correct="A">Giải thích: "Chúng tôi rất mến cô ấy" suy ra cô ấy tốt bụng (Khẳng định). Chủ ngữ "My teacher" số ít đi với "is".</div>
+            </div>
+            <!-- Q14 -->
+            <div class="question" id="ex5-q14">
+                <p>14. Sometimes a rainbow _______ after the rain.</p>
+                <div class="options-group">
+                    <label class="radio-label"><input type="radio" name="ex5_q14" value="A"> A. Appear</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q14" value="B"> B. appears</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q14" value="C"> C. not appear</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q14" value="D"> D. doesn't appears</label>
+                </div>
+                <div class="explanation" data-correct="B">Giải thích: "A rainbow" (Một cầu vồng) là danh từ số ít, động từ "appear" thêm "s" thành "appears".</div>
+            </div>
+            <!-- Q15 -->
+            <div class="question" id="ex5-q15">
+                <p>15. The train _______ at 6 am tomorrow.</p>
+                <div class="options-group">
+                    <label class="radio-label"><input type="radio" name="ex5_q14" value="A"> A. Leaves</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q14" value="B"> B. leave</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q14" value="C"> C. is leave</label>
+                    <label class="radio-label"><input type="radio" name="ex5_q14" value="D"> D. don't leave</label>
+                </div>
+                <div class="explanation" data-correct="A">Giải thích: Nói về lịch trình tàu xe chạy trong tương lai ta dùng thì hiện tại đơn. "The train" số ít nên động từ "leave" thêm "s" thành "leaves".</div>
+            </div>
+
+            <button type="button" onclick="checkExercise5()">Chấm điểm Bài 5</button>
+            <div class="result-box" id="result-ex5"></div>
+        </form>
+    </div>
+</div>
+
+<script>
+    // Hàm chấm điểm Bài 3
+    function checkExercise3() {
+        const container = document.getElementById('ex3');
+        const questions = container.querySelectorAll('.question');
+        let score = 0;
+
+        questions.forEach(q => {
+            const select = q.querySelector('select');
+            const explanation = q.querySelector('.explanation');
+            const userAnswer = select.value;
+            const correctAnswer = select.getAttribute('data-ans');
+
+            if (userAnswer === correctAnswer) {
+                score++;
+                q.className = "question correct-ans";
+                explanation.style.display = "none"; // Đúng thì ẩn giải thích hoặc hiện tùy ý
+            } else {
+                q.className = "question wrong-ans";
+                explanation.style.display = "block"; // Sai thì hiện giải thích
+            }
+        });
+
+        document.getElementById('result-ex3').innerText = `Kết quả: Chiếm được ${score}/${questions.length} câu đúng.`;
+    }
+
+    // Hàm chấm điểm Bài 4
+    function checkExercise4() {
+        const container = document.getElementById('ex4');
+        const questions = container.querySelectorAll('.question');
+        let score = 0;
+
+        questions.forEach(q => {
+            const inputs = q.querySelectorAll('input[type="text"]');
+            const explanation = q.querySelector('.explanation');
+            let isAllCorrect = true;
+
+            inputs.forEach(input => {
+                const userAns = input.value.trim().toLowerCase();
+                const correctAns = input.getAttribute('data-ans').toLowerCase();
+                if (userAns !== correctAns) {
+                    isAllCorrect = false;
+                }
+            });
+
+            if (isAllCorrect) {
+                score++;
+                q.className = "question correct-ans";
+                explanation.style.display = "none";
+            } else {
+                q.className = "question wrong-ans";
+                explanation.style.display = "block";
+            }
+        });
+
+        document.getElementById('result-ex4').innerText = `Kết quả: Chiếm được ${score}/${questions.length} câu đúng.`;
+    }
+
+    // Hàm chấm điểm Bài 5
+    function checkExercise5() {
+        const container = document.getElementById('ex5');
+        const questions = container.querySelectorAll('.question');
+        let score = 0;
+
+        questions.forEach(q => {
+            const explanation = q.querySelector('.explanation');
+            const correctAns = explanation.getAttribute('data-correct');
+            const selectedRadio = q.querySelector('input[type="radio"]:checked');
+            const userAns = selectedRadio ? selectedRadio.value : "";
+
+            if (userAns === correctAns) {
+                score++;
+                q.className = "question correct-ans";
+                explanation.style.display = "none";
+            } else {
+                q.className = "question wrong-ans";
+                explanation.style.display = "block";
+            }
+        });
+
+        document.getElementById('result-ex5').innerText = `Kết quả: Chiếm được ${score}/${questions.length} câu đúng.`;
+    }
+</script>
+
+</body>
+</html>
